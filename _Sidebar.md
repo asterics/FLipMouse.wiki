@@ -28,4 +28,4 @@
 * [[Repairing|repair]]
 * [[Software update|sw-update]]
 * [[Software issues|gui-issues]]
-* [[General issues / FAQs|issues]]
+* [[General issues / FAQs|General-troubleshooting]]
