@@ -5,7 +5,7 @@ Having problems with the construction set? Please open a GitHub issue.
 
 ## PCB (mainboard)
 
-* Use the BOM (bill of material) to reference the part names on the PCB to the real parts
+* Use the [BOM](https://github.com/asterics/FLipMouse/blob/master/Hardware/PCB-design/Lipmouse_Teensy/Lipmouse_Teensy_BOM.xls) (bill of material) to reference the part names on the PCB to the real parts
 * Due to the stacking of some parts, please solder _C2 (capacitor)_, _AUX (5x2 pin header)_ and _I2C (2x1 pin header)_ at the beginning. Otherwise it is not possible to solder these parts (their pins will be hidden under the Teensy)
 * The last part should be _SG1 (piezo buzzer)_, the buzzer is located over a few parts
 * Solder all parts with the minimum distance to the PCB!
@@ -36,6 +36,24 @@ If it is available, the best solution is a glue dedicated for acrylic glass (e.g
 Please build the sensor carrier module in one step. There is enough time afterwards to make a break!
 
 ### The sensor carrier module
+
+At this point, you should have an assembled FSR carrier, consisting of following parts:
+* Acrylic part (with 4 nibs)
+* Female connector
+* 4 FSR sensors
+
+In addition, a part is needed to apply the force to the FSRs.
+This part has a different shape, depending on the type of the mouth piece.
+Currently, a LuerLock adapter is used (Big thanks to [QuadJoy](https://quadjoy.com/) for providing the solution!). The acrylic part has a rectangular shape, 4 drills in each corner and one drill in the center.
+
+This description is for the LuerLock adapter ONLY:
+
+1. Press the white LuerLock plastic part into the hole. If necessary, use a plier (universal plier) to press it in. Adjust the position with the attached mouthpiece, that it is perpendicular.
+2. Remove the mouthpiece, without moving the LuerLock adapter. 
+3. Attach all 4 rubber pads, centered to the engraved circles.
+4. Use glue to fix the LuerLock adapter
+5. Remove any glue of the top of the rubber pads
+6. Use the M4 screws, the plates and springs to put both parts together, as it is shown in the following picture.
 
 
 A fully assembled sensor carrier module is shown in following picture:
