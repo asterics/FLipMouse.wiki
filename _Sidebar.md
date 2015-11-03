@@ -3,6 +3,17 @@
 * [[Building the construction kit|Manufacturing-the-construction-kit]]
 
 # Initialising
-*[[Initial setup|Initial-setup]]
+* [[Initial setup|Initial-setup]]
+* [[Calibration|calibration]]
+* [[GUI config|gui]]
 
 # Using
+
+# Troubleshooting
+* [[Buying electronic parts|buying-parts]]
+* [[Lasercut of the case|laser-cut]]
+* [[Building the case|case-build]]
+* [[Soldering|soldering]]
+* [[Soldering the PCB|pcb-build]]
+* [[Repairing|repair]]
+* [[Software issues|gui-issues]]
