@@ -13,6 +13,12 @@
 * [[Modes|modes]]
 * [[External buttons|external-buttons]]
 
+# Developing / Improving
+* [[Configuration API|at-api]]
+* [[Using the case design files|dev-case]]
+* [[Notes on the PCB|dev-pcb]]
+* [[General thoughts|dev-general]]
+
 # Troubleshooting
 * [[Buying the parts|buying-parts]]
 * [[Lasercut of the case|laser-cut]]
