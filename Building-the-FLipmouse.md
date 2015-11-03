@@ -15,7 +15,7 @@ Having problems with the construction set? Please open a GitHub issue.
 * The colored LEDs (_LED1, LED2, LED3_) have to be bent in a right angle. These LEDs should fit into the bottom case part.
 * The IR LED (_LED5_) can be bent to 90 degrees. This depends on the direction, which the LED should point to.
 
-## PB (daughterboard)
+## PCB (daughterboard)
 
 1. Attach all 4 screws to the acrylic part. The screw head should be on the engraved side (4 circles are engraved, as markers for the FSR sensors)
 2. The daughterboard should be on the opposite side. Try to put the PCB on the 4 screws. The 8 landing pads should be visible.
@@ -60,3 +60,5 @@ A fully assembled sensor carrier module is shown in following picture:
 ![A fully assembled sensor carrier: daughterboard PCB, 4 FSRs, female connector, 4 M4 screws, 4 plates+springs, rubberpads and mouthpiece adapter](https://github.com/asterics/FLipMouse/blob/master/img/Build1.jpg)
 
 ### The main case
+
+TBD
