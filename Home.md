@@ -1,4 +1,4 @@
-Welcome to the FLipMouse wiki! ![Small icon of a comic mouse](img/FLipmouse3.png)
+Welcome to the FLipMouse wiki! ![Small icon of a comic mouse](https://github.com/asterics/FLipMouse/blob/master/img/FLipmouse3.png)
 
 Basic information of the FLipmouse itself and the idea behind the project is available in the [project README](https://github.com/asterics/FLipMouse).
 
