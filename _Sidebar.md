@@ -2,7 +2,7 @@
 * [[Building the FLipmouse|Building-the-FLipmouse]]
 * [[Building the construction kit|Manufacturing-the-construction-kit]]
 
-# Initialising
+# Initializing
 * [[Initial setup|Initial-setup]]
 * [[Calibration|calibration]]
 * [[GUI config|gui]]
