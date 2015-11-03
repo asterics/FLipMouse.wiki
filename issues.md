@@ -1,0 +1,3 @@
+TBD
+
+Wenn die FSRs falsch aufgelötet werden....
