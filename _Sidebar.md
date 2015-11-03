@@ -12,7 +12,6 @@
 * **[[CLEANING|cleaning]]**
 * [[Modes|modes]]
 * [[External buttons|external-buttons]]
-* 
 
 # Troubleshooting
 * [[Buying the parts|buying-parts]]
