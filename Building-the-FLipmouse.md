@@ -37,4 +37,8 @@ Please build the sensor carrier module in one step. There is enough time afterwa
 
 ### The sensor carrier module
 
+
+A fully assembled sensor carrier module is shown in following picture:
+![A fully assembled sensor carrier: daughterboard PCB, 4 FSRs, female connector, 4 M4 screws, 4 plates+springs, rubberpads and mouthpiece adapter](https://github.com/asterics/FLipMouse/blob/master/img/Build1.jpg)
+
 ### The main case
