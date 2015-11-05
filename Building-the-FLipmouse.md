@@ -81,5 +81,24 @@ Procedure:
 7. Align the back part properly
 8. Use top and bottom cover to ensure everything fits. **Attention: Do NOT glue the cover parts!**
 9. Wait at least 1h
-
+..........
+10. Apply glue on one of the remaining small parts and place it in the correct position:
+* Roundly shaped parts: Front, mounted on the outside (corresponding to the front cover)
+* Trapezoidal ones: Bottom, mounted inside (corresponding to the remaining bottom cover)
+11. Repeat step 10, until all four parts are mounted
+12. Wait again at least 1h. More is better, since the first assemble of the PCB in the case requires at little of force.
 **_TBD: Picture of acrylic parts_**
+
+
+### Putting the parts together
+
+At this point, you should have following remaining parts:
+* A case with two covers (and 4 M3 screws to mount them)
+* A main PCB
+* A sensor carrier
+* A mouthpiece
+* A mounting thread (3/8")
+
+Now it's time for the final steps: the finishing
+
+TBD....
