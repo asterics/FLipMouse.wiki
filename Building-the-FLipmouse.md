@@ -71,7 +71,7 @@ Procedure:
 
 1. Align top and 2 side parts.
 2. Add the back part.
-3. ** Important: ** Please check, if every hole/drill on your alignment is equal to the following picture! Otherwise it may happen, that you have to break up the case again...
+3. **Important:** Please check, if every hole/drill on your alignment is equal to the following picture! Otherwise it may happen, that you have to break up the case again...
 4. Do a dry test, putting the parts together. 
 5. Apply glue on all joints. These are:
 * Two long edges: two times side part to top part
