@@ -1,4 +1,4 @@
-Currently, we have no detailed information how to build your FLipmouse.
+Currently, we have no simple howto or any further information how to build your FLipmouse.
 
 If you have your construction kit, following hints are important to successfully assemble the PCB and the case.
 Having problems with the construction set? Please open a GitHub issue.
@@ -61,4 +61,25 @@ A fully assembled sensor carrier module is shown in following picture:
 
 ### The main case
 
-TBD
+The main case consists of 8 glued parts and 2 covers. The covers (bottom and front) are NOT glued.
+
+To ensure a clean workflow, please arrange the acrylic parts in the correct position. The acrylic glue is usually not very handy, so preparing the parts will save your day.
+
+Following picture (TBD) shows all necessary parts for the next step. Please mind the small markers on both long edges. They should be combined to _AsTeRICS Academy_. 
+
+Procedure:
+
+1. Align top and 2 side parts.
+2. Add the back part.
+3. ** Important: ** Please check, if every hole/drill on your alignment is equal to the following picture! Otherwise it may happen, that you have to break up the case again...
+4. Do a dry test, putting the parts together. 
+5. Apply glue on all joints. These are:
+* Two long edges: two times side part to top part
+* One short edge: back to top part
+* Two extra joints: side to back part (you have to apply glue on both parts)
+6. Move the side parts to their 90° position
+7. Align the back part properly
+8. Use top and bottom cover to ensure everything fits. **Attention: Do NOT glue the cover parts!**
+9. Wait at least 1h
+
+**_TBD: Picture of acrylic parts_**
