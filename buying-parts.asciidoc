@@ -27,4 +27,5 @@ A high-quality laser cutter will cost around 10000$ (without the exhaust fan). Y
 
 If you want to buy the parts online, following list provides some companies which manufacture the laser cuts for you.
 
-FORMULAR - www.formulor.de
+* FORMULAR - charges around 20$ https://www.formulor.de
+* Polulu - charges 2,5$/min (we need 10min for 2 FLipmouse) - https://www.pololu.com/product/749
