@@ -1,4 +1,5 @@
 This section of the wiki describes you how to gather all the parts for creating your own FLipmouse. We need 2 different types of material:
+
 * The mechanical parts for the case, the mounting and finally the mouthpiece carrier.
 * The electronics, consisting of the PCB (printed circuit board) and its small electronic parts
 
