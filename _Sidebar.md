@@ -1,4 +1,5 @@
 # Creating
+* [[Buying the parts|buying-parts]]
 * [[Building the FLipmouse|Building-the-FLipmouse]]
 * [[Building the construction kit|Manufacturing-the-construction-kit]]
 
@@ -20,7 +21,6 @@
 * [[General thoughts|dev-general]]
 
 # Troubleshooting
-* [[Buying the parts|buying-parts]]
 * [[Lasercut of the case|laser-cut]]
 * [[Building the case|case-build]]
 * [[Soldering|soldering]]
