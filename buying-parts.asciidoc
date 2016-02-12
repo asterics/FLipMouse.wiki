@@ -1,0 +1,13 @@
+
+
+# Electronic parts
+
+# Mechanical parts
+
+The biggest problem of manufacturing your own FLipmouse is the acrylic case. It is not common to have a laser cutter at home. Therefore, you either buy the acrylic parts or the laser cutter. 
+
+A high-quality laser cutter will cost around 10000$ (without the exhaust fan). You can buy one on eBay for less than 500$, but you will have some disadvantages regarding precision, security and some more.
+
+If you want to buy the parts online, following list provides some companies which manufacture the laser cuts for you.
+
+FORMULAR - www.formulor.de
