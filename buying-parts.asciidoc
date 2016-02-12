@@ -13,7 +13,7 @@ The last two columns are listing the pin count (it is easier to determine the pi
 
 # Electronic parts
 
-Currently we order the electronic parts mainly via Farnell. If you don't find your country on their homepage (farnell.com[farnell.com]), please try to find your local distributor on this page: http://export.farnell.com/export-portal[export-portal]. Notice: you need to register either as a company or a student there.
+Currently we order the electronic parts mainly via Farnell. If you don't find your country on their homepage (http://farnell.com[farnell.com]), please try to find your local distributor on this page: http://export.farnell.com/export-portal[export-portal]. Notice: you need to register either as a company or a student there.
 
 Some parts are only available on https://www.digikey.com/[Digikey] or other stores. You will find information in the 'Others' column.
 
