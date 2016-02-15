@@ -29,3 +29,5 @@ If you want to buy the parts online, following list provides some companies whic
 
 * FORMULAR - charges around 20$ https://www.formulor.de
 * Polulu - charges 2,5$/min (we need 10min for 2 FLipmouse) - https://www.pololu.com/product/749
+
+Another solution to get the acrylic parts may be one of your local maker/hacker spaces. Some of them have their own lasercutter but probably all of them have encouraged people to help you. There is a list of many different hackerspaces all over the world available https://wiki.hackerspaces.org/List_of_ALL_Hacker_Spaces[here].
