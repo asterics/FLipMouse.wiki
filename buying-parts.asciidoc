@@ -5,6 +5,12 @@ This section of the wiki describes you how to gather all the parts for creating 
 
 You can find all the parts in one list in the repository: https://github.com/asterics/FLipMouse/raw/master/Hardware/PCB-design/Lipmouse_Teensy/Lipmouse_Teensy_BOM.xls[FLipmouse_Bill_of_Material].
 
+# Quickstart
+
+You are lucky if you live in a country where Digikey delivers (see: https://www.digikey.com/us/en/international/global.html[global list of Digikey destinations])! Follow http://www.digikey.com/short/3qpc3v[this] link and all electronic parts are (with the correct amount and description) in the cart, thanks to cart share!
+
+Of course, some additional parts are necessary, these are contained in this list: https://github.com/asterics/FLipMouse/raw/master/Hardware/PCB-design/Lipmouse_Teensy/Lipmouse_Teensy_BOM_woDigikey.xls[FLipmouse_Bill_of_Material_Digikey].
+
 # The BOM (bill of material)
 
 This file is usually created by the PCB editor (Eagle in our case). It contains an ID (column 'C', 'Parts') which describes the location on the PCB (the counterpart ID is printed on the PCB). If you want to order the parts, you need the amount (column 'E') and the ordering number. We will extend the list by different distributors to enable shipping all over the world.
