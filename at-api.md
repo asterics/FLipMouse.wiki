@@ -85,15 +85,25 @@ Following number mapping is used for the __AT BM__ command:
 
 
 1: internal button1 / Special UP
+
 2: external button2 / Special LEFT
+
 3: external button3 / Special RIGHT 
+
 4: alternative UP 
+
 5: alternative DOWN 
+
 6: alternative LEFT 
+
 7: alternative RIGHT
+
 8: SIP (pressure lower than sip threshold)
+
 9: Special SIP
+
 10: PUFF (pressure bigger than puff threshold)
+
 11: Special PUFF
 
 
