@@ -78,6 +78,35 @@ Following commands are currently available:
 | AT IL |   | list all available stored IR commands  |
 
 
+## Button assignments
+
+The FLipmouse has 1 internal push-button and 2 jack plugs for external buttons. In addition some other functions are mapped to virtual buttons, so they can be configured the same.
+Following number mapping is used for the __AT BM__ command:
+
 
 1: internal button1 / Special UP
 2: external button2 / Special LEFT
+3: external button3 / Special RIGHT 
+4: alternative UP 
+5: alternative DOWN 
+6: alternative LEFT 
+7: alternative RIGHT
+8: SIP (pressure lower than sip threshold)
+9: Special SIP
+10: PUFF (pressure bigger than puff threshold)
+11: Special PUFF
+
+
+## Key identifiers
+
+The key identifiers are necessary to determine which key should be pressed or released by either the "AT KP" or the "AT KR" command. Following keys are possible:
+
+    KEY_A   KEY_B   KEY_C   KEY_D    KEY_E   KEY_F   KEY_G   KEY_H   KEY_I   KEY_J    KEY_K    KEY_L
+    KEY_M   KEY_N   KEY_O   KEY_P    KEY_Q   KEY_R   KEY_S   KEY_T   KEY_U   KEY_V    KEY_W    KEY_X 
+    KEY_Y   KEY_Z   KEY_1   KEY_2    KEY_3   KEY_4   KEY_5   KEY_6   KEY_7   KEY_8    KEY_9    KEY_0
+    KEY_F1  KEY_F2  KEY_F3  KEY_F4   KEY_F5  KEY_F6  KEY_F7  KEY_F8  KEY_F9  KEY_F10  KEY_F11  KEY_F12	
+    
+    KEY_RIGHT   KEY_LEFT       KEY_DOWN        KEY_UP      KEY_ENTER    KEY_ESC   KEY_BACKSPACE   KEY_TAB	
+    KEY_HOME    KEY_PAGE_UP    KEY_PAGE_DOWN   KEY_DELETE  KEY_INSERT   KEY_END	  KEY_NUM_LOCK    KEY_SCROLL_LOCK
+    KEY_SPACE   KEY_CAPS_LOCK  KEY_PAUSE       KEY_SHIFT   KEY_CTRL     KEY_ALT   KEY_RIGHT_ALT   KEY_GUI 
+    KEY_RIGHT_GUI
