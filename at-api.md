@@ -109,7 +109,7 @@ Following number mapping is used for the __AT BM__ command:
 
 ## Key identifiers
 
-The key identifiers are necessary to determine which key should be pressed or released by either the "AT KP" or the "AT KR" command. Following keys are possible:
+The key identifiers are necessary to determine which key should be pressed or released by either the __AT KP__ or the __AT KR__ command. Following keys are possible:
 
     KEY_A   KEY_B   KEY_C   KEY_D    KEY_E   KEY_F   KEY_G   KEY_H   KEY_I   KEY_J    KEY_K    KEY_L
     KEY_M   KEY_N   KEY_O   KEY_P    KEY_Q   KEY_R   KEY_S   KEY_T   KEY_U   KEY_V    KEY_W    KEY_X 
