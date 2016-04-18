@@ -3,7 +3,7 @@ This section of the wiki describes you how to gather all the parts for creating 
 * The mechanical parts for the case, the mounting and finally the mouthpiece carrier.
 * The electronics, consisting of the PCB (printed circuit board) and its small electronic parts
 
-You can find all the parts in one list in the repository: https://github.com/asterics/FLipMouse/raw/master/Hardware/PCB-design/Lipmouse_Teensy/Lipmouse_Teensy_BOM.xls[FLipmouse_Bill_of_Material].
+You can find all the parts in one list in the repository: https://github.com/asterics/FLipMouse/raw/master/Hardware/Lipmouse_Teensy_BOM.xls[FLipmouse_Bill_of_Material].
 
 # Quickstart
 
