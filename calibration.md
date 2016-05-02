@@ -47,9 +47,23 @@ You need to follow a few additional steps to complete the setup. This chapter sh
 
 9. Adjust each sensor to the optimal possible value. Don't be afraid: your mouse cursor will move anywhere.
 
-10. If you are done, unplug the FLipmouse and close the FLipmouse GUI
+10. If you are done, unplug the FLipmouse and close the FLipmouse GUI. Now we are done for hardware calibration.
 
-**DONE!**
+11. Mount the front cover and attach the mouthpiece
+
+12. Connect the FLipmouse to the PC
+
+13. Start the FLipmouse GUI software and connect to the FLipmouse
+
+13. Open the tag "Cursor Movement": ![FLipmouse GUI screenshot, showing the sensitivity settings](https://github.com/asterics/FLipMouse/blob/master/img/GUI_cursorsensitivity.png) 
+
+14. Adjust the Deadzone value to the lowest possible value, where the mouse cursor does not move itself. Move the mouthpiece a few times and look if the mouse cursor stops if the mouthpiece is in the idle position.
+
+15. TBD...
+
+So, now we are calibrating the sip/puff sensor 
+
+TBD...
 
 
 # Runtime calibration
