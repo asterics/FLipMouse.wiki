@@ -37,9 +37,20 @@ You need to follow a few additional steps to complete the setup. This chapter sh
 
 4. Start the FLipmouse GUI software and connect to the FLipmouse
 
-5. Open the tab "Force levels": ![Screenshot of the FLipmouse GUI, showing the current force levels tab](https://github.com/asterics/FLipMouse/blob/master/img/GUI_forcelevels.png)
+5. Open the tab "Force levels": ![Screenshot of the FLipmouse GUI, showing the current force levels tab](https://github.com/asterics/FLipMouse/blob/master/img/GUI_forcelevels.png) You should see now the current values of each FSR sensor. The values maybe completely different than the ones shown in this picture.
 
-6. TBD
+6. Our goal: Each sensor value should be in the area of 500-600. You achieve the highest accuracy if all values are equal and around 520. As you can see in the picture, values from 500 to 660 are also valid (this example works very well). Follow the next steps to calibrate each sensor to a good value
+
+7. The value will increase, if you tighten the screws (turn right); the value will decrease, if you loosen the screws (turn left). Adjusting one sensor is done by turning BOTH of the nearest screws (e.g. sensor up -> turn both upper screws)
+
+8. Start with the sensor which has the highest deviation of the optimal value
+
+9. Adjust each sensor to the optimal possible value. Don't be afraid: your mouse cursor will move anywhere.
+
+10. If you are done, unplug the FLipmouse and close the FLipmouse GUI
+
+**DONE!**
+
 
 # Runtime calibration
 
