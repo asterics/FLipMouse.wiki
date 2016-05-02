@@ -28,14 +28,18 @@ You need to follow a few additional steps to complete the setup. This chapter sh
 * Calibrated sip'n'puff sensor
 
 **Steps:**
+
 1. Unmount the mouthpiece
-2. Unmount the front cover (hold by 2xM3 screws) to have access to the 4xM4 screws:
-![Front view without cover, the M4 screws are visible](https://github.com/asterics/FLipMouse/blob/master/img/FLipmouse_front.jpg)
+
+2. Unmount the front cover (hold by 2xM3 screws) to have access to the 4xM4 screws: ![Front view without cover, the M4 screws are visible](https://github.com/asterics/FLipMouse/blob/master/img/FLipmouse_front.jpg)
+
 3. Connect the FLipmouse to the PC
-3. Start the FLipmouse GUI software and connect to the FLipmouse
-4. Open the tab "Force levels":
-![Screenshot of the FLipmouse GUI, showing the current force levels tab](https://github.com/asterics/FLipMouse/blob/master/img/GUI_forcelevels.png)
-5. TBD...
+
+4. Start the FLipmouse GUI software and connect to the FLipmouse
+
+5. Open the tab "Force levels": ![Screenshot of the FLipmouse GUI, showing the current force levels tab](https://github.com/asterics/FLipMouse/blob/master/img/GUI_forcelevels.png)
+
+6. TBD
 
 # Runtime calibration
 
