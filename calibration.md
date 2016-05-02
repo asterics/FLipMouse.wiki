@@ -57,11 +57,26 @@ You need to follow a few additional steps to complete the setup. This chapter sh
 
 13. Open the tag "Cursor Movement": ![FLipmouse GUI screenshot, showing the sensitivity settings](https://github.com/asterics/FLipMouse/blob/master/img/GUI_cursorsensitivity.png) 
 
-14. Adjust the Deadzone value to the lowest possible value, where the mouse cursor does not move itself. Move the mouthpiece a few times and look if the mouse cursor stops if the mouthpiece is in the idle position.
+14. Adjust the Deadzone value to the lowest possible value, where the mouse cursor does not move itself. Move the mouthpiece a few times and look if the mouse cursor stops if the mouthpiece is in the idle position. **Remember:** Always press "Apply settings" to use the current setting
 
-15. TBD...
+15. Now it is time to adjust the mouse cursor speed to the personal needs of the user. Adjust the speed value and press the "Apply settings" button to test the current setting
 
-So, now we are calibrating the sip/puff sensor 
+16. If every setting is okay, store the values permanently to the FLipmouse via the menu "FLipmouse->Store settings to FLipmouse"
+
+Alright, we are done for the force sensors!
+
+Now we are calibrating the sip/puff sensor:
+
+1. 
+
+2.
+
+3.
+
+4.
+
+5.
+
 
 TBD...
 
