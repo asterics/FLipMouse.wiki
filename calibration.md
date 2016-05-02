@@ -67,19 +67,19 @@ Alright, we are done for the force sensors!
 
 Now we are calibrating the sip/puff sensor:
 
-1. 
+1. If the FLipmouse GUI is not connected, please follow step 2 and 3 of the previous list to connect the GUI to the FLipmouse.
 
-2.
+2. Open the tab "Sip/Puff Levels": ![Screenshot of the FLipmouse GUI, showing the sip/puff level tab](https://github.com/asterics/FLipMouse/blob/master/img/GUI_sipnpuff.png) You should see the current pressure sensor value. This value should change, if you sip or puff at the mouthpiece.
 
-3.
+3. Adjust the sip value to the needs of the user. The sip function should not be activated, if the mouthpiece is moved normally. If you don't need the sip/puff functionality at all, move all sliders to the maximum (right side) or the minimum (left side).
 
-4.
+4. Adjust the puff value according to step 3
 
-5.
+5. Redo step 3 for the hold level and the special level. Both actions should not be triggered in any way, if not desired.
 
+**Yes, we are finished :-)!**
 
-TBD...
-
+If you experience any problems during the calibration (completely wrong values, no sip/puff value,...), please have a look at the [FAQ section](https://github.com/asterics/FLipMouse/wiki/General-troubleshooting) of this wiki.
 
 # Runtime calibration
 
