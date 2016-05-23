@@ -3,6 +3,9 @@
 * [[Building the FLipmouse|Building-the-FLipmouse]]
 * [[Building the construction kit|Manufacturing-the-construction-kit]]
 
+# Addons
+* [[Bluetooth(r) connection|bt-conn]]
+
 # Initializing
 * [[Initial setup|Initial-setup]]
 * [[Calibration|calibration]]
