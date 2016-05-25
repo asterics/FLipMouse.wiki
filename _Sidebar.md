@@ -21,6 +21,7 @@
 * [[Configuration API|at-api]]
 * [[Using the case design files|dev-case]]
 * [[Notes on the PCB|dev-pcb]]
+* [[Schematic|pcbsch]]
 * [[General thoughts|dev-general]]
 
 # Troubleshooting
