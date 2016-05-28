@@ -10,8 +10,9 @@ This list shows the current supported operating systems and the functionality.
 |Linux|Bluetooth|yes|yes|no|[Bluetooth](https://github.com/asterics/FLipMouse/wiki/bt-conn) addon is needed|
 |Windows|Cable|yes|yes|yes||
 |Windows|Bluetooth|yes|yes|no|[Bluetooth](https://github.com/asterics/FLipMouse/wiki/bt-conn) addon is needed|
-|Mac OSX|Cable|yes|yes|only via terminal||
-|Mac OSX|Bluetooth|yes|yes|only via terminal|[Bluetooth](https://github.com/asterics/FLipMouse/wiki/bt-conn) addon is needed|
+|Mac OSX|Cable|yes|yes|no|El Capitan bug regarding the serial device: https://forum.pjrc.com/threads/31043-Teensyduino-1-26-Beta-1-Available/page2
+|
+|Mac OSX|Bluetooth|yes|yes|no|[Bluetooth](https://github.com/asterics/FLipMouse/wiki/bt-conn) addon is needed|
 |iOS|Cable|no|maybe|no|iOS does not support a mouse at all, maybe not even a cable connected keyboard|
 |iOS|Bluetooth|no|yes|no|iOS does not support a mouse at all. [Bluetooth](https://github.com/asterics/FLipMouse/wiki/bt-conn) addon is needed|
 
@@ -23,6 +24,7 @@ Following devices were tested if they support the FLipMouse:
 |--------|----|--------------|-------|----------|---------------|---------|
 | Lenovo PC | Debian x64 | cable | yes | yes | via terminal | should apply to every PC|
 | Lenovo PC | Windows 7 x64 | cable | yes | yes | yes | should apply to every PC|
+| Mac Pro | Mac OS X El Capitan | cable | yes | yes | no | Bug in the serial driver: https://forum.pjrc.com/threads/31043-Teensyduino-1-26-Beta-1-Available/page2 |
 | Samsung Galaxy S4 mini | Cyanogenmod 13 | cable | no | no | no | no OTG... |
 | Samsung Galaxy S3 | Android 4 | cable | yes | yes | yes ||
 
