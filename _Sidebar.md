@@ -17,6 +17,7 @@
 * **[[CLEANING|cleaning]]**
 * [[Modes|modes]]
 * [[External buttons|external-buttons]]
+* [[IR control|ircontrol]]
 
 # Developing / Improving
 * [[Configuration API|at-api]]
