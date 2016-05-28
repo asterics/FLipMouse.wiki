@@ -18,6 +18,7 @@
 * [[Modes|modes]]
 * [[External buttons|external-buttons]]
 * [[IR control|ircontrol]]
+* [[Compatibility|hcl]]
 
 # Developing / Improving
 * [[Configuration API|at-api]]
