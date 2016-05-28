@@ -19,7 +19,7 @@ This list shows the current supported operating systems and the functionality.
 
 Following devices were tested if they support the FLipMouse:
 
-| Device | OS | Connectivity | Mouse | Keyboard | Configuration | Remarks |
+| Device | OS | Connection | Mouse | Keyboard | Configuration | Remarks |
 |--------|----|--------------|-------|----------|---------------|---------|
 | Lenovo PC | Debian x64 | cable | yes | yes | via terminal | should apply to every PC|
 | Lenovo PC | Windows 7 x64 | cable | yes | yes | yes | should apply to every PC|
