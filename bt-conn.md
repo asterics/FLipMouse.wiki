@@ -5,6 +5,7 @@ The FLipMouse is usually connected via a Micro-USB cable. In some cases, this mi
 # Necessary parts
 
 * Bluetooth module
+* USB Powerbank (or any other power source for the USB connector)
 * Stripboard
 * Wire
 * Female pin header
