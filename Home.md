@@ -12,10 +12,7 @@ This wiki contains further information on 4 major topics:
 
 This topic covers all necessary information either to build your own FLipmouse with a complete construction kit or to build everything from scratch (including the lasercut, PCB and part acquisition).
 
-Currently, we are working in cooperation with a graphical school in Vienna ([http://www.graphische.net/](http://www.graphische.net/)) to create an enhanced construction manual.
-Until we finish this manual, there are hints and textual descriptions how to assemble the parts.
-
-* **Initializing**
+* **Setup**
 
 After finishing the assembly of the FLipmouse it's time to fire up your FLipmouse!
 This section contains information on uploading the firmware, calibrating your tool and configuring the FLipmouse with the GUI.
