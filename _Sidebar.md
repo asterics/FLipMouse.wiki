@@ -7,7 +7,7 @@
 # Addons
 * [[Bluetooth(r) connection|bt-conn]]
 
-# Initializing
+# Setup
 * [[Initial setup|Initial-setup]]
 * [[Calibration|calibration]]
 * [[GUI config|gui]]
