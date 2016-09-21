@@ -1,7 +1,11 @@
-Currently, we have no simple howto or any further information how to build your FLipmouse.
+This page describes the building process how to build your own FLipMouse.
+We strongly recommend to use our [Construction Manual](https://github.com/asterics/FLipMouse/raw/master/ConstructionKit/ConstructionManual.pdf), simply because it has very nice illustrations.
 
-If you have your construction kit, following hints are important to successfully assemble the PCB and the case.
-Having problems with the construction set? Please open a GitHub issue.
+If you use this manual, please read the errata file BEFORE starting, because it contains all additional information which is not contained in the pdf file yet:
+
+[Errata-ConstructionManual](https://github.com/asterics/FLipMouse/blob/master/ConstructionKit/ERRATA_construction_manual.txt)
+
+This wiki page is a textual description of the content of the construction manual.
 
 ## PCB (mainboard)
 
