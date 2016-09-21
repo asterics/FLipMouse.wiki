@@ -4,9 +4,6 @@
 * [[Building the construction kit|Manufacturing-the-construction-kit]]
 * [[Necessary tools|tools]]
 
-# Addons
-* [[Bluetooth(r) connection|bt-conn]]
-
 # Setup
 * [[Initial setup|Initial-setup]]
 * [[Calibration|calibration]]
@@ -26,6 +23,11 @@
 * [[Notes on the PCB|dev-pcb]]
 * [[Schematic|pcbsch]]
 * [[General thoughts|dev-general]]
+
+
+# Addons
+* [[Bluetooth(r) connection|bt-conn]]
+
 
 # Troubleshooting
 * [[Lasercut of the case|laser-cut]]
