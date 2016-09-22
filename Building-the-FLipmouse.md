@@ -7,7 +7,44 @@ If you use this manual, please read the errata file BEFORE starting, because it 
 
 This wiki page is a textual description of the content of the construction manual.
 
+
+### Part 1: the acrylic case
+
+The main case consists of 8 glued parts and 2 covers. The covers (bottom and front) are NOT glued.
+
+To ensure a clean workflow, please arrange the acrylic parts in the correct position. The acrylic glue is usually not very handy, so preparing the parts will save your day.
+
+Please take care of any stains of the acrylic glue, they can't be removed from acrylic glass.
+
+Procedure:
+
+1. Find the top part, which contains the letters 'A', 'T', 'R' and 'C' on the upper edge and 'A', 'a', 'e' and 'y'. In addition, 3 round holes are located on this part
+2. Find the side parts. One part contains the letters 's', 'e', 'I' and 'S', the other one 'c', 'd' and 'm'
+3. Put this 3 parts together, that you can read (NOT mirrored) the text "AsTeRICS Academy" on the upper and lower joint.
+4. Add the back part. There is only one way that this part fits. Hint: the text "USB" is mirrored.
+5. Do a dry test, putting the parts together. 
+6. Apply glue on all joints. These are:
+* Two long edges: two times side part to top part
+* One short edge: back to top part
+* Two extra joints: side to back part (you have to apply glue on both parts)
+7. Move the side parts to their 90° position
+8. Align the back part properly
+9. Use the top cover to ensure everything fits. **Attention: Do NOT glue the cover parts!**
+10. Wait at least 30min, than remove the unglued cover.
+..........
+11. Apply glue on one of the remaining small parts and place it in the correct position:
+* Roundly shaped parts: Front, mounted on the outside (corresponding to the front cover)
+* Trapezoidal ones: Bottom, mounted inside (corresponding to the remaining bottom cover)
+12. Repeat step 11, until all four parts are mounted
+13. Wait again at least 1h. More is better, since the first assemble of the PCB in the case requires at little of force.
+
+## Sensor carrier
+
+
+
 ## PCB (mainboard)
+
+** TBD, not tested from here... **
 
 * Use the [BOM](https://github.com/asterics/FLipMouse/blob/master/Hardware/PCB-design/Lipmouse_Teensy/Lipmouse_Teensy_BOM.xls) (bill of material) to reference the part names on the PCB to the real parts
 * Due to the stacking of some parts, please solder _C2 (capacitor)_, _AUX (5x2 pin header)_ and _I2C (2x1 pin header)_ at the beginning. Otherwise it is not possible to solder these parts (their pins will be hidden under the Teensy)
@@ -62,36 +99,6 @@ This description is for the LuerLock adapter ONLY:
 
 A fully assembled sensor carrier module is shown in following picture:
 ![A fully assembled sensor carrier: daughterboard PCB, 4 FSRs, female connector, 4 M4 screws, 4 plates+springs, rubberpads and mouthpiece adapter](https://github.com/asterics/FLipMouse/blob/master/img/Build1.jpg)
-
-### The main case
-
-The main case consists of 8 glued parts and 2 covers. The covers (bottom and front) are NOT glued.
-
-To ensure a clean workflow, please arrange the acrylic parts in the correct position. The acrylic glue is usually not very handy, so preparing the parts will save your day.
-
-Following picture (TBD) shows all necessary parts for the next step. Please mind the small markers on both long edges. They should be combined to _AsTeRICS Academy_. 
-
-Procedure:
-
-1. Align top and 2 side parts.
-2. Add the back part.
-3. **Important:** Please check, if every hole/drill on your alignment is equal to the following picture! Otherwise it may happen, that you have to break up the case again...
-4. Do a dry test, putting the parts together. 
-5. Apply glue on all joints. These are:
-* Two long edges: two times side part to top part
-* One short edge: back to top part
-* Two extra joints: side to back part (you have to apply glue on both parts)
-6. Move the side parts to their 90° position
-7. Align the back part properly
-8. Use top and bottom cover to ensure everything fits. **Attention: Do NOT glue the cover parts!**
-9. Wait at least 1h
-..........
-10. Apply glue on one of the remaining small parts and place it in the correct position:
-* Roundly shaped parts: Front, mounted on the outside (corresponding to the front cover)
-* Trapezoidal ones: Bottom, mounted inside (corresponding to the remaining bottom cover)
-11. Repeat step 10, until all four parts are mounted
-12. Wait again at least 1h. More is better, since the first assemble of the PCB in the case requires at little of force.
-**_TBD: Picture of acrylic parts_**
 
 
 ### Putting the parts together
