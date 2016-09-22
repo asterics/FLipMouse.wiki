@@ -3,7 +3,7 @@
 The FLipmouse firmware provides 4 different USB HID device classes:
 * Mouse
 * Keyboard
-* Joystick (currently unused)
+* Joystick
 * Serial CDC
 
 All configuration is done via the serial interface, which provides the persistent configuration of all functionalities and in addition a live mode (e.g. write "mouse move" to the serial port and the firmware moves the mouse cursor).
