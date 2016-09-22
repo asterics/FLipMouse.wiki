@@ -7,7 +7,6 @@ If you have ordered a FLipMouse construction kit, you need following tools to bu
 * Wire cutter (a small one)
 * Pointed pliers
 * Sticky tape (also known as Scotch tape)
-* Tap wrench + M3 thread cutter + M4 thread cutter
 * Scissors
 
 All other tools, parts and the glue are already provided with the construction kit.
