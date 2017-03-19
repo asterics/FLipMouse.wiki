@@ -27,6 +27,7 @@ Following devices were tested if they support the FLipMouse:
 | Mac Pro | Mac OS X El Capitan | cable | yes | yes | no | Bug in the serial driver: https://forum.pjrc.com/threads/31043-Teensyduino-1-26-Beta-1-Available/page2 |
 | Samsung Galaxy S4 mini | Cyanogenmod 13 | cable | no | no | no | no OTG... |
 | Samsung Galaxy S3 | Android 4 | cable | yes | yes | yes ||
+| Lenovo Moto G4 | Android 6 | cable | yes | yes | yes ||
 
 
 If you have any devices tested, please open up an issue, we will extend this list.
