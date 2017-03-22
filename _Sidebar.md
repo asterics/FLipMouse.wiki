@@ -15,6 +15,7 @@
 * [[Modes|modes]]
 * [[External buttons|external-buttons]]
 * [[IR control|ircontrol]]
+* [[Macros|macros]]
 * [[Compatibility|hcl]]
 
 # Developing / Improving
