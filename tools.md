@@ -18,11 +18,7 @@ A laser cutter.
 
 It is recommended to use one of your local hackerspace, if available. Otherwise you may use a company that provides a cutting service. If none of that options fit your needs, you might have a look at these links to cheap laser cutters:
 
-[Ebay.com - Laser cutter](http://www.ebay.com/itm/High-Precise-40W-CO2-Laser-Engraving-Cutting-Machine-Engraver-Cutter-USB-Port-/381548940705?hash=item58d616cda1:g:MqkAAOSw9r1WAlX0)
-
 [Ebay.com - Shop](http://stores.ebay.com/iwishbuy/)
-
-[Ebay.de - Laser cutter](http://www.ebay.de/itm/CO2-laser-graviermaschine-40W-cutting-tool-w-USB-port-engraver-Cutter-/272153153148?hash=item3f5d978e7c:g:EVMAAOSwvgdW1l3y)
 
 [Ebay.de - Shop](http://stores.ebay.de/uptotool/)
 
