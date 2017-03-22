@@ -1,7 +1,6 @@
 # Creating
 * [[Buying the parts|buying-parts]]
 * [[Building the FLipmouse|Building-the-FLipmouse]]
-* [[Building the construction kit|Manufacturing-the-construction-kit]]
 * [[Necessary tools|tools]]
 
 # Setup
