@@ -31,3 +31,12 @@ Following devices were tested if they support the FLipMouse:
 
 
 If you have any devices tested, please open up an issue, we will extend this list.
+
+# Infrared Control - compatible devices
+
+| Device | Remarks |
+|--------|---------|
+|Yamaha HTR-4065|-|
+|LG 32LN5758|-|
+|Odroid C1|-|
+
