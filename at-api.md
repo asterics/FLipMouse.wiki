@@ -18,6 +18,10 @@ Following commands are currently available:
 | AT    | --  | returns OK   |
 | AT ID | --  | returns the current version string  |
 | AT BM | number (1-11)  | set the button, which corresponds to the next command. The button assignments are described on the bottom |
+| AT MA | string | execute macro (space separated list of commands, see [Macros](https://github.com/asterics/FLipMouse/wiki/macros)) |
+| AT WA | number | wait/delay (ms); useful for macros |
+| AT RO | number (0,90,180,270) | orientation (0 => LEDs on top) |
+| AT BT | number (0,1,2) | Bluetooth mode, 1=USB only, 2=BT only, 3=both(default) |
 | **USB HID commands**  |
 | AT CL | --  | Click left mouse button |
 | AT CR | --  | Click right mouse button  |
@@ -41,6 +45,7 @@ Following commands are currently available:
 |       |   |   |
 | AT KW | string  | Keyboard write (e.g. "AT KW Hi" types "Hi"  |
 | AT KP | string  | Key press (e.g. "AT KP KEY_UP" presses the up arrow key), a full list of supported key identifiers is provided on the bottom  |
+| AT KH | string  | Key hold (e.g. "AT KP KEY_UP" presses the up arrow key), a full list of supported key identifiers is provided on the bottom  |
 | AT KR | string  | Key release (e.g. "AT KR KEY_UP" releases the up arrow key)  |
 | AT RA | --  | Release all keys  |
 | **Storage commands**  |
@@ -53,28 +58,42 @@ Following commands are currently available:
 | AT NC | --  | do nothing  |
 | AT E0 | --  | disable debug output  |
 | AT E1 | --  | enable debug output  |
+| AT E2 | --  | enable debug output (extended) |
 |**Mouthpiece settings**  |
-| AT MM | number (0,1)  | use the mouthpiece either as mouse cursor (AT MM 1) or as the alternative function (AT MM 0)  |
+| AT MM | number (0,1,2)  | use the mouthpiece either as mouse cursor (AT MM 1), alternative function (AT MM 0) or joystick (AT MM 2)  |
 | AT SW | --  | switch between cursor and alternative mode  |
 | AT SR | --  | start reporting out the raw sensor values |
 | AT ER | --  | stop reporting the sensor values  |
 | AT CA | --  | trigger zeropoint calibration  |
-| AT AX | number (0-100)  | acceleration x-axis  |
-| AT AY | number (0-100)  | acceleration y-axis  |
+| AT AX | number (0-100)  | sensitivity x-axis  |
+| AT AY | number (0-100)  | sensitivity y-axis  |
+| AT AC | number (0-100)  | acceleration  |
+| AT MS | number (0-100)  | maximum speed  |
 | AT DX | number (0-10000)  | deadzone x-axis  |
 | AT DY | number (0-10000)   | deadzone y-axis  |
 | AT TS | number (0-512)  | sip action threshold  |
+| AT SS | number (0-512)  | strong-sip action threshold  |
 | AT TP | number (512-1023)  | puff action threshold  |
-| AT SM | number (512-1023)  | special mode threshold  |
-| AT HM | number (0-512)  | hold mode threshold  |
+| AT SP | number (512-1023)  | strong-puff action threshold  |
 | AT GU | number (0-100)  | "up" sensor gain  |
 | AT GD | number (0-100)  | "down sensor gain  |
 | AT GL | number (0-100)  | "left sensor gain  |
 | AT GR | number (0-100)  | "right" sensor gain  |
+|**Joystick settings**  |
+| AT JX | number (0-1023)  | Joystick X-axis  |
+| AT JY | number (0-1023)  | Joystick Y-axis  |
+| AT JZ | number (0-1023)  | Joystick Z-axis  |
+| AT JT | number (0-1023)  | Joystick Z-rotate  |
+| AT JS | number (0-1023)  | Joystick Slider left  |
+| AT JP | number (1-32)  | Button press |
+| AT JR | number (1-32)  | Button release |
+| AT JH | number (-1, 0-315) | Joystick hat (rest position: -1, 0-315 in 45° steps) |
 | **Infrared commands**  |
 | AT IR | string  | record a new infrared command, store it with the given name  |
 | AT IP | string  | replay a recorded IR command, stored with the given name  |
 | AT IC | string  | clear an IR command, defined by the name  |
+| AT IW | --  | wipe all IR commands  |
+| AT IT | number (2-100) | timeout for recording IR commands (time[ms] between 2 edges) |
 | AT IL |   | list all available stored IR commands  |
 
 
