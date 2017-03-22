@@ -1,4 +1,8 @@
-This section of the wiki describes you how to gather all the parts for creating your own FLipMouse. We need 2 different types of material:
+This section of the wiki describes you how to gather all the parts for creating your own FLipMouse. 
+If you don't want to order all the parts on your own, please consider buying the construction set.
+Currently only via e-Mail orders (office@asterics-academy.net), but soon there will be an online-shop.
+
+We need 2 different types of material:
 
 * The mechanical parts for the case, the mounting and finally the mouthpiece carrier.
 * The electronics, consisting of the PCB (printed circuit board) and its small electronic parts
