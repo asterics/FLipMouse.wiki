@@ -36,7 +36,8 @@ If you have any devices tested, please open up an issue, we will extend this lis
 
 | Device | Remarks |
 |--------|---------|
-|Yamaha HTR-4065|-|
-|LG 32LN5758|-|
+|Yamaha HTR-4065 - HiFi receiver|-|
+|LG 32LN5758 - TV|-|
 |Odroid C1|-|
+|Luminea - IR controlled light bulb|-|
 
