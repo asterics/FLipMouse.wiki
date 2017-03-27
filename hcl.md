@@ -40,4 +40,5 @@ If you have any devices tested, please open up an issue, we will extend this lis
 |LG 32LN5758 - TV|-|
 |Odroid C1|-|
 |Luminea - IR controlled light bulb|-|
+| August MB300B FM/SD card/USB radio|-|
 
