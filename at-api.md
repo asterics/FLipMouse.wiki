@@ -1,4 +1,4 @@
-# Communication API
+# AT-commands / Communication API
 
 The FLipmouse firmware provides 4 different USB HID device classes:
 * Mouse
