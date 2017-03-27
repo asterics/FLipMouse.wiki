@@ -18,7 +18,7 @@
 * [[Compatibility|hcl]]
 
 # Developing / Improving
-* [[Configuration API|at-api]]
+* [[AT-commands / Communication API|at-api]]
 * [[Using the case design files|dev-case]]
 * [[Notes on the PCB|dev-pcb]]
 * [[Schematic|pcbsch]]
