@@ -7,5 +7,11 @@ commands which are separated by semicolons.
 
 # Usage
 
-For example: to move the mouse cursor 100 steps to the left and 20 steps up you would use the following macro text: _AT MX 100; AT MY -20_.
-For a list and detailed explanation of all supported AT-commands please have a look [[here|at-api]]
+For example: to move the mouse cursor 100 steps to the left and 20 steps up you would use the following macro text:
+
+`AT MX 100; AT MY -20`
+
+# Further Information
+
+For a list of all supported AT-commands please have a look [[here|at-api]].
+More detailed information on each command is available in the [User Manual](https://github.com/asterics/FLipMouse/raw/master/UserManualFlipMouse.pdf).
