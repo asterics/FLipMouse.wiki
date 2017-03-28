@@ -85,10 +85,15 @@ If you experience any problems during the calibration (completely wrong values, 
 
 # Runtime calibration
 
-TBD
+It is possible to calibrate the middle position of the mouthpiece via a dedicated action ("Calibrate Middle Position"). This action can be assigned like all other actions (move mouse, click, ...) to a button or an action.
+We recommend to use the strong sip action (this is also the default setting).
 
 # Start-up calibration
 
-TBD
+Every time you power up the FLipMouse (switch the PC on, plug the FLipMouse in, ...), the device is running a start-up calibration sequence.
+
+**Warning:** Please do not move/touch the mouthpiece when you plug in the FLipMouse! Otherwise the calibration might set a wrong zero-point! If this happens, the mouse cursor moves all the time. Just unplug and plug in the FLipMouse again.
 
 # Further information
+
+For more information on calibration and settings, please read the [User Manual](https://github.com/asterics/FLipMouse/raw/master/UserManualFlipMouse.pdf).
