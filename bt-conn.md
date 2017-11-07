@@ -14,14 +14,14 @@ The FLipMouse is usually connected via a Micro-USB cable. In some cases, this mi
 
 1. Solder the female header as shown in picture 1
 2. Solder wires to following pins of the header (the upper left is pin 1, the lower left is pin 2 on the main PCB):
-2 (VCC), 7 (Teensy Serial3 RX), 8 (Teensy Serial3 TX), 10 (GND)
+7 (Teensy Serial3 RX), 8 (Teensy Serial3 TX), 9 (Vin), 10 (GND)
 Please use about 5cm wire for each pin and solder only ONE side
 3. Put the wires through holes in the perfboard nearby the soldered pin
 4. Solder the Bluetooth module, and connect following pins:
 "G" -> pin 10 (GND)
 "RX" -> pin 8 (Teensy TX)
 "TX" -> pin 7 (Teensy RX)
-"Vin" -> pin 2 (VCC)
+"Vin" -> pin 9 (Vin)
 5. Mount the addon board and re-assemble the FLipMouse (Picture 3 & 4)
 
 ![Bottom view of the addon board with the pin header](https://github.com/asterics/FLipMouse/blob/master/img/bt1.jpg)
