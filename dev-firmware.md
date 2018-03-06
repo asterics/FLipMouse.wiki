@@ -1,3 +1,4 @@
+# Building or adapting the FLipMouse firmware
 Follow these steps in order to build/adapt the firmware:
 1. Clone the FLipMouse repository, https://github.com/asterics/FLipMouse
 2. Download and install the Arduino IDE, https://www.arduino.cc/en/main/software
