@@ -23,6 +23,7 @@
 * [[Notes on the PCB|dev-pcb]]
 * [[Schematic|pcbsch]]
 * [[General thoughts|dev-general]]
+* [[Building/adapting the firmware|dev-firmware]]
 
 
 # Addons
