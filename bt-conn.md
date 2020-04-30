@@ -17,6 +17,10 @@ The PCB for the Add-On module was made with [KiCad](https://www.kicad-pcb.org/).
 
 The software of the BT-Add-on module must be programmed ("flashed") into the ESP32 chip before the module is ready to use. The software is located in a seperate Github repository: [ESP32_mouse_keyboard](https://github.com/asterics/esp32_mouse_keyboard). Follow the setup instructions for the Espressif toolchain and the build instructions which are described in the Readme section of this repository. For flashing the firmware, a USB-to-UART converter (e.g an [FTDI converter cable](https://www.digikey.at/product-detail/en/ftdi-future-technology-devices-international-ltd/TTL-232R-3V3/768-1015-ND/1836393)) is needed. Alternatively, an [ESP32 programming adpater](https://www.aliexpress.com/i/32980686343.html) can be used to flash the firmware into the chip before the ESP32 is soldered to the PCB.
 
+### Using the Bluetooth Add-on Module
+After the BT-Module has been attached to the FlipMouse, a Pairing sequence with a host device must be initiated. For this, put your host device in pairing mode (e.g. in the Bluetooth settings of your PC, smartphone or tablet), and press (and hold) the small black button of the FlipMouse for about 5 seconds, until you hear a long tone. Now, a BT device "FLIPMOUSE" should be visible in the bluetooth settings of your host device an pairing should work without a passphrase. In the FlipMouse settings manager (Tab: General), the BT-connection can be activated exclusively or in parallel with the USB HID connection.
+
+
 ### Obtaining the Bluetooth Add-on Module from the AsTeRICS Foundation
 If you need the bluetooth add-on module but can't make it yourself, you can contact us via the [AsTeRICS Foundation homepage](https://www.asterics-foundation.org/). Although we cannot guarantee delivery or manufacturing times, we might find a possible solution to make BT-addon modules upon special request.
 
