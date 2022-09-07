@@ -31,7 +31,6 @@
 
 
 # Troubleshooting
-* [[Lasercut of the case|laser-cut]]
 * [[Building the case|case-build]]
 * [[Soldering|soldering]]
 * [[Soldering the PCB|pcb-build]]
