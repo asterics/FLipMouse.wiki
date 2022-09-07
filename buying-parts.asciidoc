@@ -1,17 +1,17 @@
 This section of the wiki describes you how to gather all the parts for creating your own FLipMouse. 
 If you don't want to order all the parts on your own, please consider buying the construction set.
-Currently only via e-Mail orders (office@asterics-academy.net), but soon there will be an online-shop.
+Currently only e-Mail orders (office@asterics-foundation.org), but soon we will either stock up on https://hackerspaceshop.com or provide another shop.
 
 We need 2 different types of material:
 
-* The mechanical parts for the case, the mounting and finally the mouthpiece carrier.
+* The mechanical parts for the case, the mounting and finally the mouthpiece.
 * The electronics, consisting of the PCB (printed circuit board) and its small electronic parts
 
 You can find all the parts in one list in the repository: https://github.com/asterics/FLipMouse/raw/master/Hardware/Lipmouse_Teensy_BOM.xls[FLipmouse_Bill_of_Material].
 
 # The BOM (bill of material)
 
-This file is usually created by the PCB editor (Eagle in our case). It contains an ID (column 'C', 'Parts') which describes the location on the PCB (the counterpart ID is printed on the PCB). If you want to order the parts, you need the amount (column 'E') and the ordering number. We will extend the list by different distributors to enable shipping all over the world.
+This file is usually created by the PCB editor (KiCAD in our case). It contains an ID (column 'C', 'Parts') which describes the location on the PCB (the counterpart ID is printed on the PCB). If you want to order the parts, you need the amount (column 'E') and the ordering number. We will extend the list by different distributors to enable shipping all over the world.
 
 The columns 'K' and 'L' are listing the pin count (it is easier to determine the pieces if you know at least their pin count) and the information if it is important to place the part in the correct orientation.
 
@@ -25,13 +25,4 @@ If you have problems ordering any parts, please send us a report via the GitHub 
 
 # Mechanical parts
 
-The main challenge of manufacturing your own FLipMouse is the acrylic case. It is not common to have a laser cutter at home. Therefore, you either buy the acrylic parts or the laser cutter. We are currently working on a 3D printed case, which is much easier to produce today. All the construction manual steps are tailored to the acrylic case, so please be careful if you want to use the 3D printed case.
-
-A high-quality laser cutter will cost around 10000$ (without the exhaust fan/filter system). You can buy one on eBay for less than 500$, but you will have some disadvantages regarding precision, security and some more.
-
-If you want to buy the parts online, following list provides some companies which manufacture the laser cuts for you.
-
-* FORMULAR - charges around 20$ https://www.formulor.de
-* Polulu - charges 2,5$/min (we need 10min for 2 FLipmouse) - https://www.pololu.com/product/749
-
-Another solution to get the acrylic parts may be one of your local maker/hacker spaces. Some of them have their own lasercutter but probably all of them have encouraged people to help you. There is a list of many different hackerspaces all over the world available https://wiki.hackerspaces.org/List_of_ALL_Hacker_Spaces[here].
+Additionally to all parts of the BOM (which already includes the mechanical parts to be ordered), please print out the case parts on a 3D printer.
