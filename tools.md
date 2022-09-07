@@ -12,19 +12,4 @@ All other tools, parts and the glue are already provided with the construction k
 
 # Tools to assemble a construction kit
 
-If you want to build your own construction kit, one expensive additional tool is necessary:
-
-A laser cutter.
-
-It is recommended to use one of your local hackerspace, if available. Otherwise you may use a company that provides a cutting service. If none of that options fit your needs, you might have a look at these links to cheap laser cutters:
-
-[Ebay.com - Shop](http://stores.ebay.com/iwishbuy/)
-
-[Ebay.de - Shop](http://stores.ebay.de/uptotool/)
-
-The links to the shops are necessary if the other links to the laser cutter itself are outdated.
-We tried cutting FLipMouse cases with these cheap laser cutters. It works, but you have to adjust the laser power by try & error. There is no setting possible, despite the potentiometer on the cutter.
-
-Other laser cutters from Epilog, GCC or Trotec are better, but they are very expensive. You might want to contact your local distributor for further information.
-
-In addition, you need a M3 and a M4 thread cutter.
+* 3D printer for FFF/FDM printing
