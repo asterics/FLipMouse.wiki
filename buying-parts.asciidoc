@@ -1,13 +1,13 @@
 This section of the wiki describes you how to gather all the parts for creating your own FLipMouse. 
 If you don't want to order all the parts on your own, please consider buying the construction set.
-Currently only e-Mail orders (office@asterics-foundation.org), but soon we will either stock up on https://hackerspaceshop.com or provide another shop.
+Currently only e-Mail orders (office@asterics-foundation.org), but soon (Q2 2023) we will have a web shop at the www.asterics-foundation.org[AsTeRICS Foundation] page.
 
 We need 2 different types of material:
 
 * The mechanical parts for the case, the mounting and finally the mouthpiece.
 * The electronics, consisting of the PCB (printed circuit board) and its small electronic parts
 
-You can find all the parts in one list in the repository: https://github.com/asterics/FLipMouse/raw/master/Hardware/Lipmouse_Teensy_BOM.xls[FLipmouse_Bill_of_Material].
+You can find all the parts in one list in the repository: https://github.com/asterics/FLipMouse/raw/master/Hardware/FM3_BOM.xls[FLipmouse_Bill_of_Material].
 
 # The BOM (bill of material)
 
