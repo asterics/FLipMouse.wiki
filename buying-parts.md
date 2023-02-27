@@ -1,6 +1,6 @@
 This section of the wiki describes you how to gather all the parts for creating your own FLipMouse. 
 If you don't want to order all the parts on your own, please consider buying the construction set.
-Currently only e-Mail orders (office@asterics-foundation.org), but soon (Q2 2023) we will have a web shop at the www.asterics-foundation.org[AsTeRICS Foundation] page.
+Currently only e-Mail orders (office@asterics-foundation.org), but soon (Q2 2023) we will have a web shop at the [AsTeRICS Foundation](https://www.asterics-foundation.org) page.
 
 We need 2 different types of material:
 
